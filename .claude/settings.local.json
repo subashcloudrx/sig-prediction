@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/SubashBista/OneDrive - ReUnite/Documents/Jira Analyzer/codebase/reunite-server/api/v1/webservice/admin/**)",
+      "Read(//c/Users/SubashBista/OneDrive - ReUnite/Documents/Jira Analyzer/codebase/reunite-server/api/v1/webservice/cron/bot/**)"
+    ]
+  }
+}
